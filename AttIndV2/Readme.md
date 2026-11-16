@@ -31,6 +31,8 @@ http://paypal.me/shanesdiy
 
 Put in /WIDGETS/AttIndV2/
 
+This widget provides a graphical artificial horizon attitude indicator for color screen radios (HelloRadio V16R, Radiomaster TX16S Mk1 Mk2 & Mk3, TX15, etc.) using pitch and roll telemetry data from the ELRS PWM Gyro project.  It also displays the current gyro flight mode as well as altitude and speed from sensors like the Radiomaster ERS-GPS.  Designed to confirm correct gyro setup and functionality for PWM receivers equipped MPU6050, SC7U22, and LSM6DXX IMU chips.  This includes production made receivers such as the HelloRadioSky HR7EG, HR8EG, and others as they are released.  Also works with DIY gyro modifications for many ELRS PWM receivers including, but not limited to, the Radiomaster ER6, ER8, etc., BetaFPV SuperP, HelloRadio HR7E, HR8E with add-on MPU6050 or SC7U22 IMU boards.
+
 This version 2, "AttIndV2", widget adds GPS speed (GSpd) left of the roll arc, GPS altitude (GAlt) right of the roll arc if you have speed and
 altitude telemetry available, from an ERS-GPS for example, and gyro flight mode (FM) in the upper right when using widget window "App mode" or
 "Full screen". Half screen widget size is good for minimal size but does not show the speed or altitude. You will see an "A" in the upper right
