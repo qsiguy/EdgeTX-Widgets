@@ -42,7 +42,7 @@ Widget confirmed functional as of 6/25/2026 with HelloRadio V16R, Radiomaster TX
 
 Requires pitch and roll telemetry value from receivers such as the
 HelloRadio HR7EG, HR8EG, and other DIY ELRS gyro receivers like the BetaFPV SuperP and Radiomaster ER6/ER8, using the
-MPU6050, SC7U22 or LSM6DXX IMU (Inertial Measurement Unit)  
+MPU6050, MPU6515 (MPU6050 clone), SC7U22 or LSM6DXX IMU (Inertial Measurement Unit)  
 **Does NOT work with Spektrum DSMX gyro receivers as they do not have real time pitch and roll values via telemetry**
 
 <img width="480" height="272" alt="AttIndV2 Full02" src="https://github.com/user-attachments/assets/888baa78-2045-4819-817a-5014ccb61136" />
