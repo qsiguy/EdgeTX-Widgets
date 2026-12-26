@@ -75,7 +75,7 @@ Minimum Telemetry Ratio Settings
 <img width="480" height="272" alt="Telemetry edit 05" src="https://github.com/user-attachments/assets/9262684f-0f24-49ea-8654-4667ad326073" />
 
 Pitch telemetry value must be named "Ptch", roll must be named
-"Roll", flight mode must be "FM", speed must be "GSPd", and altitude must be "GAlt".
+"Roll", flight mode must be "FM", speed must be "GSpd", and altitude must be "GAlt".
 Telemetry names can be renamed in the radio telemetry list
 or if another name is desired, edit lines 244 - 248 of the main.lua with your actual
 telemetry names.
